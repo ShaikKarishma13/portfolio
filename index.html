@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shaik Karishma | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f1f5f9;
+color:#1e293b;
+transition:0.4s;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.dark .card{
+background:#1e293b;
+color:white;
+}
+
+.dark nav{
+background:#020617;
+}
+
+/* DARK MODE BUTTON */
+
+.toggle{
+position:fixed;
+top:20px;
+right:20px;
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 14px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+z-index:1000;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0f172a;
+color:white;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+background:linear-gradient(to right,#e0f2fe,#f8fafc);
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.tagline{
+color:#2563eb;
+font-weight:600;
+margin-bottom:15px;
+}
+
+.hero img{
+width:220px;
+border-radius:50%;
+border:6px solid #2563eb;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* BUTTONS */
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#2563eb;
+color:white;
+border-radius:6px;
+text-decoration:none;
+margin-right:10px;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 8%;
+}
+
+h2{
+font-size:30px;
+margin-bottom:25px;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.skill{
+background:#2563eb;
+color:white;
+padding:10px;
+border-radius:6px;
+text-align:center;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#2563eb;
+}
+
+/* INTERNSHIPS */
+
+.timeline{
+display:grid;
+gap:20px;
+}
+
+/* CERTIFICATES */
+
+.cert-list{
+display:grid;
+gap:20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:10px 18px;
+background:#2563eb;
+color:white;
+border-radius:6px;
+text-decoration:none;
+}
+
+/* THANK YOU */
+
+.thanks{
+text-align:center;
+background:#e0f2fe;
+padding:60px 20px;
+border-radius:10px;
+}
+
+.thanks button{
+margin-top:20px;
+padding:12px 22px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:40px;
+text-align:center;
+padding:20px;
+background:#0f172a;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleMode()">☀️</button>
+
+<nav>
+
+<h3>Karishma</h3>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#internships">Internships</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero" id="about">
+
+<div class="hero-text">
+
+<h1>Shaik Karishma</h1>
+
+<p class="tagline">Building smart solutions with AI, ML, and code.</p>
+
+<p>
+Hi, I'm Shaik Karishma — a curious mind, problem solver, and aspiring software engineer.
+I enjoy building intelligent systems using AI, Machine Learning, and Web Technologies.
+</p>
+
+<a class="btn" href="https://github.com/ShaikKarishma13" target="_blank">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/shaik-karishma-3302b4339" target="_blank">LinkedIn</a>
+<a class="btn" href="resume.pdf" download>Download Resume</a>
+
+</div>
+
+<img src="profile.jpeg" alt="Shaik Karishma">
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">C</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">DBMS</div>
+<div class="skill">IoT</div>
+<div class="skill">Networking</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Plant Disease Prediction using AI</h3>
+<p>Deep learning model built with TensorFlow to detect plant diseases.</p>
+</div>
+
+<div class="card">
+<h3>Heart Disease Risk Prediction</h3>
+<p>Machine learning project using KNN and Naive Bayes models.</p>
+</div>
+
+<div class="card">
+<h3>Network Simulation</h3>
+<p>Designed and simulated network topologies using Cisco Packet Tracer.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="internships">
+
+<h2>Internships</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>Cisco Networking Internship</h3>
+<p>Worked on networking concepts and Packet Tracer simulations.</p>
+</div>
+
+<div class="card">
+<h3>Microsoft Edunet Foundation — AI Intern</h3>
+<p>Developed plant disease prediction system using AI.</p>
+</div>
+
+<div class="card">
+<h3>VaultofCodes — Web Development Intern</h3>
+<p>Worked on real-world web development tasks.</p>
+</div>
+
+<div class="card">
+<h3>CodTech IT Solutions — Python Intern</h3>
+<p>Strengthened Python programming and problem solving.</p>
+</div>
+
+<div class="card">
+<h3>Cognifyz Technologies — Java Development Intern</h3>
+<p>Worked on Java programming and debugging tasks.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certificates">
+
+<h2>Certificates</h2>
+
+<div class="cert-list">
+
+<div class="card">
+<h3>Cisco Networking & Cybersecurity Certifications</h3>
+<ul>
+<li>Getting Started with Cisco Packet Tracer</li>
+<li>Exploring Networking with Cisco Packet Tracer</li>
+<li>Introduction to Cybersecurity</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Programming for Problem Solving with C — Talentio</h3>
+<p>Strong foundation in C programming and problem solving.</p>
+</div>
+
+<div class="card">
+<h3>Python Programming Certifications — Udemy</h3>
+<ul>
+<li>Python Programming for Beginners</li>
+<li>Python Programming Beyond Basics</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Machine Learning Certifications — IBM Skills Network</h3>
+<ul>
+<li>Machine Learning with Python</li>
+<li>A Quick Introduction to Machine Learning</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Fundamentals of IoT Bootcamp</h3>
+<p>Hands-on exposure to IoT concepts and devices.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<p>Email: <a href="mailto:sk.karishma1310@gmail.com">sk.karishma1310@gmail.com</a></p>
+
+<a href="https://github.com/ShaikKarishma13">GitHub</a>
+<a href="https://www.linkedin.com/in/shaik-karishma-3302b4339">LinkedIn</a>
+
+</section>
+
+<section class="thanks">
+
+<h2>Thanks for visiting my portfolio!</h2>
+
+<p>I appreciate you taking the time to explore my work.</p>
+
+<button onclick="thanks()">Say Hello 👋</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shaik Karishma</p>
+
+</footer>
+
+<script>
+
+function toggleMode(){
+
+document.body.classList.toggle("dark");
+
+let btn=document.querySelector(".toggle");
+
+if(document.body.classList.contains("dark")){
+btn.innerHTML="🌙";
+}else{
+btn.innerHTML="☀️";
+}
+
+}
+
+function thanks(){
+alert("Thanks for checking my portfolio! Feel free to connect with me.");
+}
+
+</script>
+
+</body>
+</html>
